@@ -1,0 +1,50 @@
+{
+  "jaipur": {
+    "title": "Hawa Mahal, Jaipur, India.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal,_Jaipur,_India.jpg",
+    "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/w/index.php?title=User:Janwiki&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Janwiki (page does not exist)\">Janwiki</a> assumed (based on copyright claims).",
+    "license": "Public domain",
+    "license_url": "",
+    "changes": "Resized thumbnail; displayed with a CSS crop. No content edits."
+  },
+  "udaipur": {
+    "title": "City Palace by lake Pichola, Udaipur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Palace_by_lake_Pichola,_Udaipur.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://flickr.com/people/29913465@N00\">tommy</a>",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized thumbnail; displayed with a CSS crop. No content edits."
+  },
+  "goa": {
+    "title": "Baga Beach, Goa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baga_Beach,_Goa.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Slyronit\" title=\"User:Slyronit\">Slyronit</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized thumbnail; displayed with a CSS crop. No content edits."
+  },
+  "varanasi": {
+    "title": "Munshi Ghat in Varanasi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Munshi_Ghat_in_Varanasi.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/85254122@N00\">Patrick Barry</a> from san francisco, ca, usa",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized thumbnail; displayed with a CSS crop. No content edits."
+  },
+  "manali": {
+    "title": "Kullu Valley, Beas River near Manali, India.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kullu_Valley,_Beas_River_near_Manali,_India.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized thumbnail; displayed with a CSS crop. No content edits."
+  },
+  "prayagraj": {
+    "title": "New Yamuna bridge, Allahabad.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Yamuna_bridge,_Allahabad.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%B6_%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A4%BE\" title=\"User:सर्वेश मिश्रा\">सर्वेश मिश्रा</a>",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized thumbnail; displayed with a CSS crop. No content edits."
+  }
+}
