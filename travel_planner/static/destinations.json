@@ -1,0 +1,428 @@
+[
+  {
+    "name": "Jaipur",
+    "country": "India",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "description": "Pink city streets, royal palaces and vibrant bazaars.",
+    "room_economy": 1200,
+    "room_standard": 2200,
+    "places": [
+      {
+        "id": "jaipur-1",
+        "name": "Amber Fort",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 500,
+        "description": "Explore the hilltop fort; confirm ticket and opening details.",
+        "map_query": "Amber Fort, Jaipur, India"
+      },
+      {
+        "id": "jaipur-2",
+        "name": "Hawa Mahal",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 200,
+        "description": "Discover the celebrated facade and old-city lanes.",
+        "map_query": "Hawa Mahal, Jaipur, India"
+      },
+      {
+        "id": "jaipur-3",
+        "name": "City Palace",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 700,
+        "description": "Explore royal architecture and museum spaces.",
+        "map_query": "City Palace, Jaipur, India"
+      },
+      {
+        "id": "jaipur-4",
+        "name": "Jal Mahal viewpoint",
+        "tags": [
+          "Nature"
+        ],
+        "sample_entry": 0,
+        "description": "Enjoy the lakeside view from the public promenade.",
+        "map_query": "Jal Mahal viewpoint, Jaipur, India"
+      },
+      {
+        "id": "jaipur-5",
+        "name": "Johari Bazaar",
+        "tags": [
+          "Food"
+        ],
+        "sample_entry": 0,
+        "description": "Explore market lanes and local food options.",
+        "map_query": "Johari Bazaar, Jaipur, India"
+      },
+      {
+        "id": "jaipur-6",
+        "name": "Central Park",
+        "tags": [
+          "Relaxation"
+        ],
+        "sample_entry": 0,
+        "description": "Take an easy park walk and rest.",
+        "map_query": "Central Park, Jaipur, India"
+      }
+    ]
+  },
+  {
+    "name": "Udaipur",
+    "country": "India",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "description": "Lakeside evenings and the quiet charm of Rajasthan.",
+    "room_economy": 1300,
+    "room_standard": 2400,
+    "places": [
+      {
+        "id": "udaipur-1",
+        "name": "City Palace",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 500,
+        "description": "Explore palace courtyards and museum exhibits.",
+        "map_query": "City Palace, Udaipur, India"
+      },
+      {
+        "id": "udaipur-2",
+        "name": "Lake Pichola promenade",
+        "tags": [
+          "Relaxation"
+        ],
+        "sample_entry": 0,
+        "description": "Walk along the lake and enjoy the views.",
+        "map_query": "Lake Pichola promenade, Udaipur, India"
+      },
+      {
+        "id": "udaipur-3",
+        "name": "Saheliyon Ki Bari",
+        "tags": [
+          "Nature"
+        ],
+        "sample_entry": 100,
+        "description": "Visit the historic gardens.",
+        "map_query": "Saheliyon Ki Bari, Udaipur, India"
+      },
+      {
+        "id": "udaipur-4",
+        "name": "Jagdish Temple",
+        "tags": [
+          "Spiritual"
+        ],
+        "sample_entry": 0,
+        "description": "Visit the temple respectfully; confirm access.",
+        "map_query": "Jagdish Temple, Udaipur, India"
+      },
+      {
+        "id": "udaipur-5",
+        "name": "Fateh Sagar Lake",
+        "tags": [
+          "Nature"
+        ],
+        "sample_entry": 0,
+        "description": "Enjoy lakeside time and local cafes.",
+        "map_query": "Fateh Sagar Lake, Udaipur, India"
+      },
+      {
+        "id": "udaipur-6",
+        "name": "Old city food walk",
+        "tags": [
+          "Food"
+        ],
+        "sample_entry": 0,
+        "description": "Explore local food lanes at your own pace.",
+        "map_query": "Old city food walk, Udaipur, India"
+      }
+    ]
+  },
+  {
+    "name": "Goa",
+    "country": "India",
+    "latitude": 15.4909,
+    "longitude": 73.8278,
+    "description": "Coastal walks, Portuguese heritage and slow sunsets.",
+    "room_economy": 1500,
+    "room_standard": 2800,
+    "places": [
+      {
+        "id": "goa-1",
+        "name": "Basilica of Bom Jesus",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 0,
+        "description": "Visit the historic basilica; confirm visitor access.",
+        "map_query": "Basilica of Bom Jesus, Goa, India"
+      },
+      {
+        "id": "goa-2",
+        "name": "Fontainhas",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 0,
+        "description": "Walk through the Latin Quarter streets.",
+        "map_query": "Fontainhas, Goa, India"
+      },
+      {
+        "id": "goa-3",
+        "name": "Miramar Beach",
+        "tags": [
+          "Relaxation"
+        ],
+        "sample_entry": 0,
+        "description": "Enjoy a beach walk; follow local safety advice.",
+        "map_query": "Miramar Beach, Goa, India"
+      },
+      {
+        "id": "goa-4",
+        "name": "Dona Paula viewpoint",
+        "tags": [
+          "Nature"
+        ],
+        "sample_entry": 100,
+        "description": "Explore the coastal viewpoint.",
+        "map_query": "Dona Paula viewpoint, Goa, India"
+      },
+      {
+        "id": "goa-5",
+        "name": "Panjim market",
+        "tags": [
+          "Food"
+        ],
+        "sample_entry": 0,
+        "description": "Browse markets and explore local food.",
+        "map_query": "Panjim market, Goa, India"
+      },
+      {
+        "id": "goa-6",
+        "name": "Calangute Beach",
+        "tags": [
+          "Adventure"
+        ],
+        "sample_entry": 0,
+        "description": "Explore the beachfront; water sports are not included.",
+        "map_query": "Calangute Beach, Goa, India"
+      }
+    ]
+  },
+  {
+    "name": "Varanasi",
+    "country": "India",
+    "latitude": 25.3176,
+    "longitude": 82.9739,
+    "description": "Riverfront mornings and centuries of living heritage.",
+    "room_economy": 1000,
+    "room_standard": 1800,
+    "places": [
+      {
+        "id": "varanasi-1",
+        "name": "Assi Ghat",
+        "tags": [
+          "Spiritual"
+        ],
+        "sample_entry": 0,
+        "description": "Explore the riverfront respectfully.",
+        "map_query": "Assi Ghat, Varanasi, India"
+      },
+      {
+        "id": "varanasi-2",
+        "name": "Dashashwamedh Ghat",
+        "tags": [
+          "Spiritual"
+        ],
+        "sample_entry": 0,
+        "description": "Visit the ghat; confirm ceremony timings locally.",
+        "map_query": "Dashashwamedh Ghat, Varanasi, India"
+      },
+      {
+        "id": "varanasi-3",
+        "name": "Sarnath",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 200,
+        "description": "Explore the heritage area and museum options.",
+        "map_query": "Sarnath, Varanasi, India"
+      },
+      {
+        "id": "varanasi-4",
+        "name": "Ramnagar Fort",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 200,
+        "description": "Visit the historic fort; confirm access.",
+        "map_query": "Ramnagar Fort, Varanasi, India"
+      },
+      {
+        "id": "varanasi-5",
+        "name": "Old city food walk",
+        "tags": [
+          "Food"
+        ],
+        "sample_entry": 0,
+        "description": "Explore local food lanes.",
+        "map_query": "Old city food walk, Varanasi, India"
+      },
+      {
+        "id": "varanasi-6",
+        "name": "BHU campus area",
+        "tags": [
+          "Relaxation"
+        ],
+        "sample_entry": 0,
+        "description": "Explore accessible public areas; follow campus rules.",
+        "map_query": "BHU campus area, Varanasi, India"
+      }
+    ]
+  },
+  {
+    "name": "Manali",
+    "country": "India",
+    "latitude": 32.2432,
+    "longitude": 77.1892,
+    "description": "Mountain air, cedar forests and relaxed Himalayan days.",
+    "room_economy": 1400,
+    "room_standard": 2400,
+    "places": [
+      {
+        "id": "manali-1",
+        "name": "Hadimba Devi Temple",
+        "tags": [
+          "Spiritual"
+        ],
+        "sample_entry": 0,
+        "description": "Visit the temple and forest surroundings.",
+        "map_query": "Hadimba Devi Temple, Manali, India"
+      },
+      {
+        "id": "manali-2",
+        "name": "Old Manali",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 0,
+        "description": "Explore village lanes and cafes.",
+        "map_query": "Old Manali, Manali, India"
+      },
+      {
+        "id": "manali-3",
+        "name": "Van Vihar",
+        "tags": [
+          "Nature"
+        ],
+        "sample_entry": 100,
+        "description": "Take a forest park walk.",
+        "map_query": "Van Vihar, Manali, India"
+      },
+      {
+        "id": "manali-4",
+        "name": "Vashisht village",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 0,
+        "description": "Explore the village and local heritage.",
+        "map_query": "Vashisht village, Manali, India"
+      },
+      {
+        "id": "manali-5",
+        "name": "Solang Valley",
+        "tags": [
+          "Adventure"
+        ],
+        "sample_entry": 0,
+        "description": "Enjoy valley views; paid adventure activities are excluded.",
+        "map_query": "Solang Valley, Manali, India"
+      },
+      {
+        "id": "manali-6",
+        "name": "Mall Road",
+        "tags": [
+          "Food"
+        ],
+        "sample_entry": 0,
+        "description": "Explore markets and dining options.",
+        "map_query": "Mall Road, Manali, India"
+      }
+    ]
+  },
+  {
+    "name": "Prayagraj",
+    "country": "India",
+    "latitude": 25.4358,
+    "longitude": 81.8463,
+    "description": "River heritage, gardens and historic city landmarks.",
+    "room_economy": 1000,
+    "room_standard": 1800,
+    "places": [
+      {
+        "id": "prayagraj-1",
+        "name": "Triveni Sangam riverbank",
+        "tags": [
+          "Spiritual"
+        ],
+        "sample_entry": 0,
+        "description": "Visit the riverbank; boats are not included.",
+        "map_query": "Triveni Sangam riverbank, Prayagraj, India"
+      },
+      {
+        "id": "prayagraj-2",
+        "name": "Anand Bhavan",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 200,
+        "description": "Explore the museum; confirm opening days.",
+        "map_query": "Anand Bhavan, Prayagraj, India"
+      },
+      {
+        "id": "prayagraj-3",
+        "name": "Chandra Shekhar Azad Park",
+        "tags": [
+          "Nature"
+        ],
+        "sample_entry": 50,
+        "description": "Take a park walk and rest.",
+        "map_query": "Chandra Shekhar Azad Park, Prayagraj, India"
+      },
+      {
+        "id": "prayagraj-4",
+        "name": "Allahabad Museum",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 100,
+        "description": "Explore museum collections; confirm access.",
+        "map_query": "Allahabad Museum, Prayagraj, India"
+      },
+      {
+        "id": "prayagraj-5",
+        "name": "Khusro Bagh",
+        "tags": [
+          "Culture"
+        ],
+        "sample_entry": 0,
+        "description": "Explore the historic garden and monuments.",
+        "map_query": "Khusro Bagh, Prayagraj, India"
+      },
+      {
+        "id": "prayagraj-6",
+        "name": "Civil Lines food walk",
+        "tags": [
+          "Food"
+        ],
+        "sample_entry": 0,
+        "description": "Explore local cafes and food options.",
+        "map_query": "Civil Lines food walk, Prayagraj, India"
+      }
+    ]
+  }
+]
