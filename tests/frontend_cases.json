@@ -1,0 +1,7022 @@
+[
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1330.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 350.0,
+      "transport": 180.0,
+      "activities": 700.0,
+      "other": 100.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1330.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1770.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 700.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1770.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1770.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 700.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1770.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2660.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 700.0,
+      "transport": 360.0,
+      "activities": 1400.0,
+      "other": 200.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2660.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 3540.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 1400.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3540.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 3540.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 1400.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3540.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6650.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1750.0,
+      "transport": 900.0,
+      "activities": 3500.0,
+      "other": 500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      6650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8850.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 3500.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      8850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8850.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 3500.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      8850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5690.0,
+    "categories": {
+      "accommodation": 2400.0,
+      "food": 1050.0,
+      "transport": 540.0,
+      "activities": 1400.0,
+      "other": 300.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2530.0,
+      2530.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 9010.0,
+    "categories": {
+      "accommodation": 4400.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 1400.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3970.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 9010.0,
+    "categories": {
+      "accommodation": 4400.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 1400.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3970.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8980.0,
+    "categories": {
+      "accommodation": 2400.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 2800.0,
+      "other": 600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3860.0,
+      3860.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8980.0,
+    "categories": {
+      "accommodation": 2400.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 2800.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3860.0,
+      3860.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 13620.0,
+    "categories": {
+      "accommodation": 4400.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 2800.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5740.0,
+      5740.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 23650.0,
+    "categories": {
+      "accommodation": 7200.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 7000.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 23650.0,
+    "categories": {
+      "accommodation": 7200.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 7000.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 36250.0,
+    "categories": {
+      "accommodation": 13200.0,
+      "food": 9750.0,
+      "transport": 4800.0,
+      "activities": 7000.0,
+      "other": 1500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      15450.0,
+      15450.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 14840.0,
+    "categories": {
+      "accommodation": 8400.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 1400.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2530.0,
+      2530.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 14840.0,
+    "categories": {
+      "accommodation": 8400.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 1400.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2530.0,
+      2530.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 25360.0,
+    "categories": {
+      "accommodation": 15400.0,
+      "food": 5200.0,
+      "transport": 2560.0,
+      "activities": 1400.0,
+      "other": 800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3970.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 21280.0,
+    "categories": {
+      "accommodation": 8400.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 2800.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3860.0,
+      3860.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 21280.0,
+    "categories": {
+      "accommodation": 8400.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 2800.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3860.0,
+      3860.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 35320.0,
+    "categories": {
+      "accommodation": 15400.0,
+      "food": 10400.0,
+      "transport": 5120.0,
+      "activities": 2800.0,
+      "other": 1600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5740.0,
+      5740.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 57400.0,
+    "categories": {
+      "accommodation": 25200.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 7000.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 57400.0,
+    "categories": {
+      "accommodation": 25200.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 7000.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 96000.0,
+    "categories": {
+      "accommodation": 46200.0,
+      "food": 26000.0,
+      "transport": 12800.0,
+      "activities": 7000.0,
+      "other": 4000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      15450.0,
+      15450.0,
+      11950.0,
+      11950.0,
+      11950.0,
+      11950.0,
+      11950.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 25820.0,
+    "categories": {
+      "accommodation": 15600.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 1400.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2530.0,
+      2530.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 25820.0,
+    "categories": {
+      "accommodation": 15600.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 1400.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2530.0,
+      2530.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      1830.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 44980.0,
+    "categories": {
+      "accommodation": 28600.0,
+      "food": 9100.0,
+      "transport": 4480.0,
+      "activities": 1400.0,
+      "other": 1400.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3970.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      3270.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 36040.0,
+    "categories": {
+      "accommodation": 15600.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 2800.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3860.0,
+      3860.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 36040.0,
+    "categories": {
+      "accommodation": 15600.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 2800.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3860.0,
+      3860.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      2460.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 61360.0,
+    "categories": {
+      "accommodation": 28600.0,
+      "food": 18200.0,
+      "transport": 8960.0,
+      "activities": 2800.0,
+      "other": 2800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5740.0,
+      5740.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      4340.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 97900.0,
+    "categories": {
+      "accommodation": 46800.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 7000.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 97900.0,
+    "categories": {
+      "accommodation": 46800.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 7000.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Jaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 97900.0,
+    "categories": {
+      "accommodation": 46800.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 7000.0,
+      "other": 7000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      10250.0,
+      10250.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      6750.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1130.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 350.0,
+      "transport": 180.0,
+      "activities": 500.0,
+      "other": 100.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1130.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1570.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 500.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1570.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1570.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 500.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1570.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2260.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 700.0,
+      "transport": 360.0,
+      "activities": 1000.0,
+      "other": 200.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 3140.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 1000.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 3140.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 1000.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5650.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1750.0,
+      "transport": 900.0,
+      "activities": 2500.0,
+      "other": 500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      5650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7850.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 2500.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7850.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 2500.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5090.0,
+    "categories": {
+      "accommodation": 2600.0,
+      "food": 1050.0,
+      "transport": 540.0,
+      "activities": 600.0,
+      "other": 300.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2430.0,
+      2030.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8610.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 600.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3570.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8610.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 600.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3570.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7580.0,
+    "categories": {
+      "accommodation": 2600.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 1200.0,
+      "other": 600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3560.0,
+      2760.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7580.0,
+    "categories": {
+      "accommodation": 2600.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 1200.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3560.0,
+      2760.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 12420.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 1200.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5540.0,
+      4740.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20250.0,
+    "categories": {
+      "accommodation": 7800.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 3000.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20250.0,
+    "categories": {
+      "accommodation": 7800.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 3000.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 33450.0,
+    "categories": {
+      "accommodation": 14400.0,
+      "food": 9750.0,
+      "transport": 4800.0,
+      "activities": 3000.0,
+      "other": 1500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      15050.0,
+      13050.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 14740.0,
+    "categories": {
+      "accommodation": 9100.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 600.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2430.0,
+      2030.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 14740.0,
+    "categories": {
+      "accommodation": 9100.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 600.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2430.0,
+      2030.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 25960.0,
+    "categories": {
+      "accommodation": 16800.0,
+      "food": 5200.0,
+      "transport": 2560.0,
+      "activities": 600.0,
+      "other": 800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3570.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20380.0,
+    "categories": {
+      "accommodation": 9100.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 1200.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3560.0,
+      2760.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20380.0,
+    "categories": {
+      "accommodation": 9100.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 1200.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3560.0,
+      2760.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 35120.0,
+    "categories": {
+      "accommodation": 16800.0,
+      "food": 10400.0,
+      "transport": 5120.0,
+      "activities": 1200.0,
+      "other": 1600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5540.0,
+      4740.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 55500.0,
+    "categories": {
+      "accommodation": 27300.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 3000.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 55500.0,
+    "categories": {
+      "accommodation": 27300.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 3000.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 96200.0,
+    "categories": {
+      "accommodation": 50400.0,
+      "food": 26000.0,
+      "transport": 12800.0,
+      "activities": 3000.0,
+      "other": 4000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      15050.0,
+      13050.0,
+      12550.0,
+      12550.0,
+      12550.0,
+      12550.0,
+      12550.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 26320.0,
+    "categories": {
+      "accommodation": 16900.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 600.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2430.0,
+      2030.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 26320.0,
+    "categories": {
+      "accommodation": 16900.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 600.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2430.0,
+      2030.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      1930.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 46780.0,
+    "categories": {
+      "accommodation": 31200.0,
+      "food": 9100.0,
+      "transport": 4480.0,
+      "activities": 600.0,
+      "other": 1400.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3970.0,
+      3570.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 35740.0,
+    "categories": {
+      "accommodation": 16900.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 1200.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3560.0,
+      2760.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 35740.0,
+    "categories": {
+      "accommodation": 16900.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 1200.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3560.0,
+      2760.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      2560.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 62360.0,
+    "categories": {
+      "accommodation": 31200.0,
+      "food": 18200.0,
+      "transport": 8960.0,
+      "activities": 1200.0,
+      "other": 2800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5540.0,
+      4740.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 97800.0,
+    "categories": {
+      "accommodation": 50700.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 3000.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 97800.0,
+    "categories": {
+      "accommodation": 50700.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 3000.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Udaipur",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 97800.0,
+    "categories": {
+      "accommodation": 50700.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 3000.0,
+      "other": 7000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      9550.0,
+      7550.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      7050.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 630.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 350.0,
+      "transport": 180.0,
+      "activities": 0.0,
+      "other": 100.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1070.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 0.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1070.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 0.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1260.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 700.0,
+      "transport": 360.0,
+      "activities": 0.0,
+      "other": 200.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2140.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 0.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2140.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 0.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 3150.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1750.0,
+      "transport": 900.0,
+      "activities": 0.0,
+      "other": 500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5350.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 0.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5350.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 0.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 4990.0,
+    "categories": {
+      "accommodation": 3000.0,
+      "food": 1050.0,
+      "transport": 540.0,
+      "activities": 100.0,
+      "other": 300.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2130.0,
+      2130.0,
+      730.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8910.0,
+    "categories": {
+      "accommodation": 5600.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 100.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3870.0,
+      3870.0,
+      1170.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8910.0,
+    "categories": {
+      "accommodation": 5600.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 100.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3870.0,
+      3870.0,
+      1170.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6980.0,
+    "categories": {
+      "accommodation": 3000.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 200.0,
+      "other": 600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2760.0,
+      2760.0,
+      1460.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6980.0,
+    "categories": {
+      "accommodation": 3000.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 200.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2760.0,
+      2760.0,
+      1460.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 12220.0,
+    "categories": {
+      "accommodation": 5600.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 200.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4940.0,
+      4940.0,
+      2340.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 18950.0,
+    "categories": {
+      "accommodation": 9000.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 500.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      3650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 18950.0,
+    "categories": {
+      "accommodation": 9000.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 500.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      3650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 33350.0,
+    "categories": {
+      "accommodation": 16800.0,
+      "food": 9750.0,
+      "transport": 4800.0,
+      "activities": 500.0,
+      "other": 1500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      13750.0,
+      13750.0,
+      5850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 15640.0,
+    "categories": {
+      "accommodation": 10500.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 100.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2130.0,
+      2130.0,
+      2230.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 15640.0,
+    "categories": {
+      "accommodation": 10500.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 100.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2130.0,
+      2130.0,
+      2230.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 28260.0,
+    "categories": {
+      "accommodation": 19600.0,
+      "food": 5200.0,
+      "transport": 2560.0,
+      "activities": 100.0,
+      "other": 800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3870.0,
+      3870.0,
+      3970.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20780.0,
+    "categories": {
+      "accommodation": 10500.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 200.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2760.0,
+      2760.0,
+      2960.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20780.0,
+    "categories": {
+      "accommodation": 10500.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 200.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2760.0,
+      2760.0,
+      2960.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 36920.0,
+    "categories": {
+      "accommodation": 19600.0,
+      "food": 10400.0,
+      "transport": 5120.0,
+      "activities": 200.0,
+      "other": 1600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4940.0,
+      4940.0,
+      5140.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 57200.0,
+    "categories": {
+      "accommodation": 31500.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 500.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      8150.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 57200.0,
+    "categories": {
+      "accommodation": 31500.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 500.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      8150.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 57200.0,
+    "categories": {
+      "accommodation": 31500.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 500.0,
+      "other": 4000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      8150.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 28420.0,
+    "categories": {
+      "accommodation": 19500.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 100.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2130.0,
+      2130.0,
+      2230.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 28420.0,
+    "categories": {
+      "accommodation": 19500.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 100.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2130.0,
+      2130.0,
+      2230.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      2130.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 51480.0,
+    "categories": {
+      "accommodation": 36400.0,
+      "food": 9100.0,
+      "transport": 4480.0,
+      "activities": 100.0,
+      "other": 1400.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3870.0,
+      3870.0,
+      3970.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      3870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 37340.0,
+    "categories": {
+      "accommodation": 19500.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 200.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2760.0,
+      2760.0,
+      2960.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 37340.0,
+    "categories": {
+      "accommodation": 19500.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 200.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2760.0,
+      2760.0,
+      2960.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      2760.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 66560.0,
+    "categories": {
+      "accommodation": 36400.0,
+      "food": 18200.0,
+      "transport": 8960.0,
+      "activities": 200.0,
+      "other": 2800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4940.0,
+      4940.0,
+      5140.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      4940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 103100.0,
+    "categories": {
+      "accommodation": 58500.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 500.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      8150.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 103100.0,
+    "categories": {
+      "accommodation": 58500.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 500.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      8150.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Goa",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 103100.0,
+    "categories": {
+      "accommodation": 58500.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 500.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      7650.0,
+      8150.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      7650.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1030.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 350.0,
+      "transport": 180.0,
+      "activities": 400.0,
+      "other": 100.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1030.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1470.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 400.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1470.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1470.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 400.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1470.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2060.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 700.0,
+      "transport": 360.0,
+      "activities": 800.0,
+      "other": 200.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2060.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2940.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 800.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2940.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2940.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 800.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2940.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5150.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1750.0,
+      "transport": 900.0,
+      "activities": 2000.0,
+      "other": 500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      5150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7350.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 2000.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7350.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 2000.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 4290.0,
+    "categories": {
+      "accommodation": 2000.0,
+      "food": 1050.0,
+      "transport": 540.0,
+      "activities": 400.0,
+      "other": 300.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7210.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 400.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3270.0,
+      2870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7210.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 400.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3270.0,
+      2870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6580.0,
+    "categories": {
+      "accommodation": 2000.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 800.0,
+      "other": 600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3060.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 10820.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 800.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4740.0,
+      3940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 10820.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 800.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4740.0,
+      3940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17450.0,
+    "categories": {
+      "accommodation": 6000.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 2000.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17450.0,
+    "categories": {
+      "accommodation": 6000.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 2000.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 28850.0,
+    "categories": {
+      "accommodation": 10800.0,
+      "food": 9750.0,
+      "transport": 4800.0,
+      "activities": 2000.0,
+      "other": 1500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      12750.0,
+      10750.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 12440.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 400.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 12440.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 400.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 21560.0,
+    "categories": {
+      "accommodation": 12600.0,
+      "food": 5200.0,
+      "transport": 2560.0,
+      "activities": 400.0,
+      "other": 800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3270.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17880.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 800.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3060.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17880.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 800.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3060.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 30520.0,
+    "categories": {
+      "accommodation": 12600.0,
+      "food": 10400.0,
+      "transport": 5120.0,
+      "activities": 800.0,
+      "other": 1600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4740.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 48200.0,
+    "categories": {
+      "accommodation": 21000.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 2000.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 48200.0,
+    "categories": {
+      "accommodation": 21000.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 2000.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 82600.0,
+    "categories": {
+      "accommodation": 37800.0,
+      "food": 26000.0,
+      "transport": 12800.0,
+      "activities": 2000.0,
+      "other": 4000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      12750.0,
+      10750.0,
+      10750.0,
+      10750.0,
+      10750.0,
+      10750.0,
+      10750.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 22220.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 400.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 22220.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 400.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 38780.0,
+    "categories": {
+      "accommodation": 23400.0,
+      "food": 9100.0,
+      "transport": 4480.0,
+      "activities": 400.0,
+      "other": 1400.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3270.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 31440.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 800.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3060.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 31440.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 800.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3060.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 54160.0,
+    "categories": {
+      "accommodation": 23400.0,
+      "food": 18200.0,
+      "transport": 8960.0,
+      "activities": 800.0,
+      "other": 2800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4740.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 85100.0,
+    "categories": {
+      "accommodation": 39000.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 2000.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 85100.0,
+    "categories": {
+      "accommodation": 39000.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 2000.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Varanasi",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 85100.0,
+    "categories": {
+      "accommodation": 39000.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 2000.0,
+      "other": 7000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      8150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 630.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 350.0,
+      "transport": 180.0,
+      "activities": 0.0,
+      "other": 100.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1070.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 0.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1070.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 0.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1260.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 700.0,
+      "transport": 360.0,
+      "activities": 0.0,
+      "other": 200.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2140.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 0.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2140.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 0.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 3150.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1750.0,
+      "transport": 900.0,
+      "activities": 0.0,
+      "other": 500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5350.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 0.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 5350.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 0.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 4790.0,
+    "categories": {
+      "accommodation": 2800.0,
+      "food": 1050.0,
+      "transport": 540.0,
+      "activities": 100.0,
+      "other": 300.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      2030.0,
+      730.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8110.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 100.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3470.0,
+      3470.0,
+      1170.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 8110.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 100.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3470.0,
+      3470.0,
+      1170.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6780.0,
+    "categories": {
+      "accommodation": 2800.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 200.0,
+      "other": 600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2660.0,
+      2660.0,
+      1460.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 11420.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 200.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      4540.0,
+      2340.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 11420.0,
+    "categories": {
+      "accommodation": 4800.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 200.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      4540.0,
+      2340.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 18350.0,
+    "categories": {
+      "accommodation": 8400.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 500.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      3650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 18350.0,
+    "categories": {
+      "accommodation": 8400.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 500.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      3650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 30950.0,
+    "categories": {
+      "accommodation": 14400.0,
+      "food": 9750.0,
+      "transport": 4800.0,
+      "activities": 500.0,
+      "other": 1500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      12550.0,
+      12550.0,
+      5850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 14940.0,
+    "categories": {
+      "accommodation": 9800.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 100.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      2030.0,
+      2130.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 14940.0,
+    "categories": {
+      "accommodation": 9800.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 100.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      2030.0,
+      2130.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 25460.0,
+    "categories": {
+      "accommodation": 16800.0,
+      "food": 5200.0,
+      "transport": 2560.0,
+      "activities": 100.0,
+      "other": 800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3470.0,
+      3470.0,
+      3570.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20080.0,
+    "categories": {
+      "accommodation": 9800.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 200.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2660.0,
+      2660.0,
+      2860.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 20080.0,
+    "categories": {
+      "accommodation": 9800.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 200.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2660.0,
+      2660.0,
+      2860.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 34120.0,
+    "categories": {
+      "accommodation": 16800.0,
+      "food": 10400.0,
+      "transport": 5120.0,
+      "activities": 200.0,
+      "other": 1600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      4540.0,
+      4740.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 55100.0,
+    "categories": {
+      "accommodation": 29400.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 500.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      7850.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 55100.0,
+    "categories": {
+      "accommodation": 29400.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 500.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      7850.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 93700.0,
+    "categories": {
+      "accommodation": 50400.0,
+      "food": 26000.0,
+      "transport": 12800.0,
+      "activities": 500.0,
+      "other": 4000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      12550.0,
+      12550.0,
+      13050.0,
+      12550.0,
+      12550.0,
+      12550.0,
+      12550.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 27120.0,
+    "categories": {
+      "accommodation": 18200.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 100.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      2030.0,
+      2130.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 27120.0,
+    "categories": {
+      "accommodation": 18200.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 100.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2030.0,
+      2030.0,
+      2130.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      2030.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 46280.0,
+    "categories": {
+      "accommodation": 31200.0,
+      "food": 9100.0,
+      "transport": 4480.0,
+      "activities": 100.0,
+      "other": 1400.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3470.0,
+      3470.0,
+      3570.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      3470.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 36040.0,
+    "categories": {
+      "accommodation": 18200.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 200.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2660.0,
+      2660.0,
+      2860.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 36040.0,
+    "categories": {
+      "accommodation": 18200.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 200.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2660.0,
+      2660.0,
+      2860.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      2660.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 61360.0,
+    "categories": {
+      "accommodation": 31200.0,
+      "food": 18200.0,
+      "transport": 8960.0,
+      "activities": 200.0,
+      "other": 2800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      4540.0,
+      4740.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      4540.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 99200.0,
+    "categories": {
+      "accommodation": 54600.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 500.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      7850.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 99200.0,
+    "categories": {
+      "accommodation": 54600.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 500.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      7850.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Manali",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 99200.0,
+    "categories": {
+      "accommodation": 54600.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 500.0,
+      "other": 7000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7350.0,
+      7350.0,
+      7850.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      7350.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 930.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 350.0,
+      "transport": 180.0,
+      "activities": 300.0,
+      "other": 100.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      930.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1370.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 300.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1370.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1370.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 650.0,
+      "transport": 320.0,
+      "activities": 300.0,
+      "other": 100.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      1370.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 1860.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 700.0,
+      "transport": 360.0,
+      "activities": 600.0,
+      "other": 200.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1860.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2740.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 600.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2740.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 2740.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1300.0,
+      "transport": 640.0,
+      "activities": 600.0,
+      "other": 200.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      2740.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 4650.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 1750.0,
+      "transport": 900.0,
+      "activities": 1500.0,
+      "other": 500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      4650.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6850.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 1500.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      6850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 1,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6850.0,
+    "categories": {
+      "accommodation": 0.0,
+      "food": 3250.0,
+      "transport": 1600.0,
+      "activities": 1500.0,
+      "other": 500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      6850.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 4240.0,
+    "categories": {
+      "accommodation": 2000.0,
+      "food": 1050.0,
+      "transport": 540.0,
+      "activities": 350.0,
+      "other": 300.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1930.0,
+      1630.0,
+      680.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7160.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 350.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3170.0,
+      2870.0,
+      1120.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 7160.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 1950.0,
+      "transport": 960.0,
+      "activities": 350.0,
+      "other": 300.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3170.0,
+      2870.0,
+      1120.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 6480.0,
+    "categories": {
+      "accommodation": 2000.0,
+      "food": 2100.0,
+      "transport": 1080.0,
+      "activities": 700.0,
+      "other": 600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2860.0,
+      2260.0,
+      1360.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 10720.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 700.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      3940.0,
+      2240.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 10720.0,
+    "categories": {
+      "accommodation": 3600.0,
+      "food": 3900.0,
+      "transport": 1920.0,
+      "activities": 700.0,
+      "other": 600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      3940.0,
+      2240.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17200.0,
+    "categories": {
+      "accommodation": 6000.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 1750.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      3400.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17200.0,
+    "categories": {
+      "accommodation": 6000.0,
+      "food": 5250.0,
+      "transport": 2700.0,
+      "activities": 1750.0,
+      "other": 1500.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      3400.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 3,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 28600.0,
+    "categories": {
+      "accommodation": 10800.0,
+      "food": 9750.0,
+      "transport": 4800.0,
+      "activities": 1750.0,
+      "other": 1500.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      12250.0,
+      10750.0,
+      5600.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 12390.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 350.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1930.0,
+      1630.0,
+      1680.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 12390.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 2800.0,
+      "transport": 1440.0,
+      "activities": 350.0,
+      "other": 800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1930.0,
+      1630.0,
+      1680.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 21510.0,
+    "categories": {
+      "accommodation": 12600.0,
+      "food": 5200.0,
+      "transport": 2560.0,
+      "activities": 350.0,
+      "other": 800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3170.0,
+      2870.0,
+      2920.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17780.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 700.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2860.0,
+      2260.0,
+      2360.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 17780.0,
+    "categories": {
+      "accommodation": 7000.0,
+      "food": 5600.0,
+      "transport": 2880.0,
+      "activities": 700.0,
+      "other": 1600.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2860.0,
+      2260.0,
+      2360.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 30420.0,
+    "categories": {
+      "accommodation": 12600.0,
+      "food": 10400.0,
+      "transport": 5120.0,
+      "activities": 700.0,
+      "other": 1600.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      3940.0,
+      4040.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 47950.0,
+    "categories": {
+      "accommodation": 21000.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 1750.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      6400.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 47950.0,
+    "categories": {
+      "accommodation": 21000.0,
+      "food": 14000.0,
+      "transport": 7200.0,
+      "activities": 1750.0,
+      "other": 4000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      6400.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 8,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 82350.0,
+    "categories": {
+      "accommodation": 37800.0,
+      "food": 26000.0,
+      "transport": 12800.0,
+      "activities": 1750.0,
+      "other": 4000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      12250.0,
+      10750.0,
+      11000.0,
+      10750.0,
+      10750.0,
+      10750.0,
+      10750.0,
+      5350.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 22170.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 350.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1930.0,
+      1630.0,
+      1680.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 22170.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 4900.0,
+      "transport": 2520.0,
+      "activities": 350.0,
+      "other": 1400.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      1930.0,
+      1630.0,
+      1680.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      1630.0,
+      630.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 1,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 38730.0,
+    "categories": {
+      "accommodation": 23400.0,
+      "food": 9100.0,
+      "transport": 4480.0,
+      "activities": 350.0,
+      "other": 1400.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      3170.0,
+      2870.0,
+      2920.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      2870.0,
+      1070.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 31340.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 700.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2860.0,
+      2260.0,
+      2360.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 31340.0,
+    "categories": {
+      "accommodation": 13000.0,
+      "food": 9800.0,
+      "transport": 5040.0,
+      "activities": 700.0,
+      "other": 2800.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      2860.0,
+      2260.0,
+      2360.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      2260.0,
+      1260.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 2,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 54060.0,
+    "categories": {
+      "accommodation": 23400.0,
+      "food": 18200.0,
+      "transport": 8960.0,
+      "activities": 700.0,
+      "other": 2800.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      4540.0,
+      3940.0,
+      4040.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      3940.0,
+      2140.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 500,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 84850.0,
+    "categories": {
+      "accommodation": 39000.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 1750.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      6400.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 12000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 84850.0,
+    "categories": {
+      "accommodation": 39000.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 1750.0,
+      "other": 7000.0
+    },
+    "status": "infeasible",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      6400.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  },
+  {
+    "request": {
+      "destination": "Prayagraj",
+      "start_date": "2026-10-14",
+      "days": 14,
+      "travellers": 5,
+      "budget": 100000,
+      "travel_type": "Friends",
+      "interests": [
+        "Culture",
+        "Food"
+      ],
+      "notes": ""
+    },
+    "total": 84850.0,
+    "categories": {
+      "accommodation": 39000.0,
+      "food": 24500.0,
+      "transport": 12600.0,
+      "activities": 1750.0,
+      "other": 7000.0
+    },
+    "status": "within_budget",
+    "day_totals": [
+      7650.0,
+      6150.0,
+      6400.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      6150.0,
+      3150.0
+    ]
+  }
+]
